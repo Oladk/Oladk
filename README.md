@@ -24,13 +24,13 @@ I bridge the gap between complex data science and executive decision-making. As 
 I am currently focusing my research and analysis on the following sectors:
 * **Finance & Banking:** Risk mitigation and fraud detection.
 * **Supply Chain:** Optimization and demand forecasting.
-* **Marketing:** 
+* **Marketing** 
 * **Retail:** Customer Lifetime Value (CLV) and Churn prediction.
 
 ---
 
 ### 📫 Let's Connect
-* **LinkedIn:** [Ronald Oladé Dossou-kohi](https://www.linkedin.com/in/ronald-olad%C3%A9-dossou-kohi-a1b8291a4)
+* **LinkedIn:** [Ronald Oladé Dossou-kohi](https://www.linkedin.com/in/ronald-dossoukohi)
 * **Email:** [oladedossoukohi@gmail.com]
 
 ---
