@@ -1,36 +1,20 @@
-# 👨‍💻 Ronald Oladé Dossou-kohi
-### Data Scientist | Strategic Analyst | Aspiring Data Consultant
+# Ronald Oladé Dossou-Kohi
 
-> "Data is the new oil, but only if you know how to refine it into strategy."
+**Data Analyst** · Statistician-economist engineer (ISE, Bac+6) · Cotonou, Benin
 
----
+I turn raw business data into KPIs, dashboards and decisions teams can act on. Two years as a data analyst in a marketing and media agency: data cleaning across sources, KPI tracking for 30+ field agents, Power BI reporting and campaign measurement.
 
-### 🎯 Professional Mission
-I bridge the gap between complex data science and executive decision-making. As an Analyst evolving into a Data Scientist, my focus is not just on building high-accuracy models, but on ensuring those models drive **measurable business value**, **ROI**, and **operational efficiency**.
+**Tools:** SQL · Power BI (DAX) · Excel · Python (pandas, statsmodels) · R
 
----
+## Case studies
 
-### 🛠️ Core Competencies
+| Project | Question | Stack |
+|---|---|---|
+| [seller-growth-analytics](https://github.com/Oladk/seller-growth-analytics) | A marketplace signs sellers, but do they sell? Data quality, acquisition funnel, activation, cohorts, payments and seller segments, on real Olist data, with a Power BI report and a decision memo | SQL (DuckDB), Power BI, Python |
+| [ab-test-decision-playbook](https://github.com/Oladk/ab-test-decision-playbook) | Should a mobile game keep a product change? From A/B test checks to a written decision, on real data from 90,189 players | SQL, Python (statsmodels) |
+| [kiva-inclusion-analysis](https://github.com/Oladk/kiva-inclusion-analysis) | Who gets microloans, where and for what? Analysis of Kiva.org loans with SQL queries and a Power BI dashboard | SQL, Power BI, Python |
+| [telco-churn-analysis](https://github.com/Oladk/telco-churn-analysis) | Which telecom customers leave, and why? Exploratory analysis and churn classification on the IBM Telco dataset | Python |
 
-| **Advanced Analytics** | **Data Science & ML** | **Business Consulting** |
-| :--- | :--- | :--- |
-| Exploratory Data Analysis (EDA) | Predictive Modeling (Scikit-Learn) | KPI Identification & Strategy |
-| Statistical Hypothesis Testing | Supervised/Unsupervised Learning | Stakeholder Management |
-| Advanced SQL & Data Wrangling | Time Series Forecasting | Technical Translation (Tech to Bio) |
+## Contact
 
----
-
-### 📈 Industry Interests
-I am currently focusing my research and analysis on the following sectors:
-* **Finance & Banking:** Risk mitigation and fraud detection.
-* **Supply Chain:** Optimization and demand forecasting.
-* **Marketing** 
-* **Retail:** Customer Lifetime Value (CLV) and Churn prediction.
-
----
-
-### 📫 Let's Connect
-* **LinkedIn:** [Ronald Oladé Dossou-kohi](https://www.linkedin.com/in/ronald-dossoukohi)
-* **Email:** [oladedossoukohi@gmail.com]
-
----
+[LinkedIn](https://www.linkedin.com/in/ronald-dossoukohi) · oladedossoukohi@gmail.com
