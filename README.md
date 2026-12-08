@@ -1,19 +1,53 @@
 # Ronald Oladé Dossou-Kohi
 
-**Data Analyst** · Statistician-economist engineer (ISE, Bac+6) · Cotonou, Benin
+**Data Analyst · Quantitative Business Analyst** · Statistics, BI and decision support · Finance and risk in development
+Statistician-economist engineer (ISE, Bac+6) · Cotonou, Benin · Working in French and English
 
-I turn raw business data into KPIs, dashboards and decisions teams can act on. Two years as a data analyst in a marketing and media agency: data cleaning across sources, KPI tracking for 30+ field agents, Power BI reporting and campaign measurement.
+I turn raw business data into KPIs, dashboards and decisions teams can act on. Two years as a data analyst in a marketing and media agency: data cleaning across sources, KPI tracking for 30+ field agents, Power BI reporting and campaign measurement. I am building a specialisation in finance and credit risk (CFI FMVA in progress).
 
-**Tools:** SQL · Power BI (DAX) · Excel · Python (pandas, statsmodels) · R
+Open to full-time roles and to short remote analytics missions.
 
-## Case studies
+**Tools:** SQL · Power BI (DAX) · Excel · Python (pandas, statsmodels, scikit-learn) · R
 
-| Project | Question | Stack |
+## Case studies by domain
+
+Each case starts from a business question and ends with a recommendation. Each one states where its data comes from.
+
+### Performance analysis and BI
+
+| Case | The question | Delivered |
 |---|---|---|
-| [seller-growth-analytics](https://github.com/Oladk/seller-growth-analytics) | A marketplace signs sellers, but do they sell? Data quality, acquisition funnel, activation, cohorts, payments and seller segments, on real Olist data, with a Power BI report and a decision memo | SQL (DuckDB), Power BI, Python |
-| [ab-test-decision-playbook](https://github.com/Oladk/ab-test-decision-playbook) | Should a mobile game keep a product change? From A/B test checks to a written decision, on real data from 90,189 players | SQL, Python (statsmodels) |
-| [kiva-inclusion-analysis](https://github.com/Oladk/kiva-inclusion-analysis) | Who gets microloans, where and for what? Analysis of Kiva.org loans with SQL queries and a Power BI dashboard | SQL, Power BI, Python |
-| [telco-churn-analysis](https://github.com/Oladk/telco-churn-analysis) | Which telecom customers leave, and why? Exploratory analysis and churn classification on the IBM Telco dataset | Python |
+| [seller-growth-analytics](https://github.com/Oladk/seller-growth-analytics) | A marketplace signs sellers, but do they sell, and why has revenue stopped growing? | SQL warehouse, 4-page Power BI report, decision memo. Real Olist data |
+
+### Statistics, experiments and research
+
+| Case | The question | Delivered |
+|---|---|---|
+| [ab-test-decision-playbook](https://github.com/Oladk/ab-test-decision-playbook) | Should a mobile game keep a product change? | Experiment checks, power analysis, written decision. Real data, 90,189 players |
+| [kiva-inclusion-analysis](https://github.com/Oladk/kiva-inclusion-analysis) | Who gets microloans in Sub-Saharan Africa, where and for what? | Statistical analysis, SQL, Power BI dashboard. Real Kiva data |
+
+### Customer and marketing analytics
+
+| Case | The question | Delivered |
+|---|---|---|
+| [telco-churn-analysis](https://github.com/Oladk/telco-churn-analysis) | Which telecom customers leave, and where should a retention team look first? | Exploratory analysis and churn model. Public IBM Telco data |
+
+### Finance and risk
+
+| Case | The question | Delivered |
+|---|---|---|
+| [pd-ecl-credit-risk](https://github.com/Oladk/pd-ecl-credit-risk) | How do a probability of default, a loss rate and an exposure combine into an expected loss? | Method exercise on **synthetic data**, not a real portfolio |
+
+## How I work
+
+1. Start from the decision to support, not from the dataset.
+2. Check the data before any number: missing values, duplicates, definitions.
+3. Answer with numbers and their limits: sample size, uncertainty, association or cause.
+4. Deliver in the format the team uses: a dashboard, a one-page memo, an action list.
+
+## En bref
+
+Data Analyst et Business Analyst quantitatif, ingénieur statisticien-économiste (ISE). J'aide les équipes à passer des données à la décision : indicateurs, tableaux de bord Power BI, analyses statistiques et notes de recommandation. Spécialisation en cours : finance et risque de crédit. Disponible pour un poste ou pour des missions d'analyse à distance.
 
 ## Contact
 
