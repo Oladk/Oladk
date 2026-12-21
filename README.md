@@ -51,4 +51,4 @@ Data Analyst et Business Analyst quantitatif, ingénieur statisticien-économist
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ronald-dossoukohi) · oladedossoukohi@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ronald-dossoukohi)
