@@ -7,6 +7,8 @@ I turn raw business data into KPIs, dashboards and decisions teams can act on. T
 
 Open to full-time roles and to short remote analytics missions.
 
+**Portfolio site (in French):** [oladk.github.io](https://oladk.github.io), eight case studies for companies and institutions, each summarised on one page.
+
 **Tools:** SQL · Power BI (DAX) · Excel · Python (pandas, statsmodels, scikit-learn) · R
 
 ## Case studies by domain
