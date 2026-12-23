@@ -1,6 +1,7 @@
 # Ronald Oladé Dossou-Kohi
 
 **Statistician-economist engineer (ISE, Bac+6) and data analyst** · Cotonou, Benin · Available now
+
 Surveys, impact evaluation and economic analysis · BI and decision support · Finance and risk in development · Working in French and English
 
 I turn raw data into indicators, dashboards and decisions that companies and institutions can act on. More than two years as a statistician and data analyst in a marketing and media agency: surveys and field teams, data cleaning across sources, KPI tracking for 30+ field agents, Power BI reporting and campaign measurement. I am building a specialisation in finance and credit risk (CFI FMVA in progress).
