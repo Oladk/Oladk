@@ -27,13 +27,13 @@ Each case starts from a decision question and ends with a recommendation. The mi
 
 | Case | The question | Delivered |
 |---|---|---|
-| [benin-financial-inclusion-survey](https://github.com/Oladk/benin-financial-inclusion-survey) | Who still has no financial account in Benin, and which channel reaches them? | Survey analysis with sampling weights and margins of error, full report, note, deck. Real Afrobarometer data, 1,200 adults |
+| [benin-financial-inclusion-survey](https://github.com/Oladk/benin-financial-inclusion-survey) | Who still has no financial account in Benin, and which channel reaches them? | Survey analysis with sampling weights and margins of error, full report, note, deck. Real Afrobarometer data, 1,200 adults, compared with the World Bank's Global Findex |
 | [benin-macro-diagnostic-uemoa](https://github.com/Oladk/benin-macro-diagnostic-uemoa) | Has Benin's growth changed pace, and does it meet the UEMOA convergence criteria? | Statistical diagnosis in R, full report, note, deck, Excel model. Real IMF and World Bank data |
 | [benin-macro-forecast-uemoa](https://github.com/Oladk/benin-macro-forecast-uemoa) | Which method forecasts Benin's growth and inflation best, and do monthly prices help? | Forecast comparison on 20 past forecasts, in R, full report, note, deck, Excel. Real IMF and World Bank data |
 | [local-development-impact-evaluation](https://github.com/Oladk/local-development-impact-evaluation) | Did a local development programme work, and what method tells us so? | Results framework and impact evaluation in R, on a published randomised trial in 236 villages. Full report, note, deck, dashboard, Excel. Real public data |
 | [pastoral-monitoring-data-management](https://github.com/Oladk/pastoral-monitoring-data-management) | How do you turn weekly phone reports from herding sites into a monthly alert? | Bilingual collection form, cleaning and checks, SQL indicators, alerts, Excel tracker, Power BI report, data-protection rules, note. Real public data (Action Against Hunger sentinel sites) |
 | [ab-test-decision-playbook](https://github.com/Oladk/ab-test-decision-playbook) | Should a mobile game keep a product change? | Experiment checks, power analysis, written decision, note and deck. Real data, 90,189 players |
-| [kiva-inclusion-analysis](https://github.com/Oladk/kiva-inclusion-analysis) | Where does microcredit go in Africa, and does a portfolio depend too much on a few countries or partners? | Two cases: allocation compared with poverty, and concentration risk with an Excel monitoring tool. SQL, Power BI, notes, decks. Real Kiva data |
+| [kiva-inclusion-analysis](https://github.com/Oladk/kiva-inclusion-analysis) | Where does microcredit go in Africa, and does a portfolio depend too much on a few countries or partners? | Two cases: allocation compared with poverty, and concentration risk with an Excel monitoring tool. Python, Excel, notes, decks. Real Kiva data |
 
 ### Customer and marketing analytics
 
